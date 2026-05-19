@@ -1,0 +1,39 @@
+.gradle/
+build/
+**/build/
+local.properties
+.idea/
+*.iml
+.DS_Store
+DerivedData/
+xcuserdata/
+
+# Local development tools and downloads
+.tools/
+.env.android
+local.properties
+
+# Gradle / Kotlin / Android build output
+.gradle/
+build/
+*/build/
+*.apk
+*.aab
+*.ap_
+*.dex
+
+# Android Studio / IntelliJ
+.idea/
+*.iml
+
+# iOS / Xcode
+iosApp/build/
+*.xcworkspace/xcuserdata/
+*.xcodeproj/xcuserdata/
+DerivedData/
+*.xcarchive
+*.ipa
+
+# OS files
+.DS_Store
+Thumbs.db
